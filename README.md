@@ -72,16 +72,35 @@ Waze is a Google-owned, community-driven navigation and real-time traffic applic
 
 Everything profiled for Waze is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/waze/](https://apis.io/providers/waze/)** — or go straight to one of the APIs or properties below.
 
-### APIs (4)
+### APIs (5)
 
 - [Waze Deep Links](https://apis.io/apis/waze/waze-deep-links/) — URL-invocation API to open the Waze app from an external link to locate an address, drop a pin, or start navigation. Query params include ll (lat,lon), q…
 - [Waze iFrame (Live Map)](https://apis.io/apis/waze/waze-iframe-live-map/) — Embeddable client-side component that renders the interactive Waze Live Map inside a web page via an <iframe>, with zoom, lat, lon, pin, and desc…
 - [Waze for Cities Data Feeds](https://apis.io/apis/waze/waze-for-cities-data-feeds/) — Partner data-exchange for road closures, incidents, and working vehicles using CIFS (preferred), WZDx, DATEX II, or ESRI formats; Waze returns a…
 - [Waze Transport SDK](https://apis.io/apis/waze/waze-transport-sdk/) — Partner-gated SDK for transportation apps to add ETA and routing points and trip-data collection using Waze real-time traffic and location data.
+- [Waze API](https://apis.io/apis/waze/waze-api/) — Waze API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-10); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [PostV1BetaModelsGemini35FlashGeneratecontentRequest](https://apis.io/schemas/waze/waze-post-v1-beta-models-gemini35-flash-generatecontent-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Waze Context](https://apis.io/jsonld/waze/waze-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Waze API Rules](https://apis.io/rules/waze/waze-rules/)
 
 #### Security (3)
 
@@ -105,16 +124,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 24.0** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.2** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 10.5 |
-| Developer ergonomics | 45.2 |
-| Access clarity | 21.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 50.0 |
+| Access clarity | 42.6 |
 
 **Agent readiness 2.5** — human-only
 
@@ -139,6 +158,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 25.5** — Horizontal (data, software, accessibility, platform)
 
